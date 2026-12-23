@@ -14,7 +14,7 @@
   <meta property="og:title" content="주차장 볼라드 설치, 카스토퍼·코너보호대까지" />
   <meta property="og:description" content="주차장과 상가 앞 볼라드, U자형 안전바, 카스토퍼, 코너보호대를 한 번에 설치합니다. 바닥 재질별 고정. 서울·경기·인천 출장." />
   <meta property="og:url" content="https://organiccej.github.io/Bollardkiller/" />
-  <meta property="og:image" content="https://organiccej.github.io/Bollardkiller/assets/guri-jangja-crosswalk-bollard.jpg" />
+  <meta property="og:image" content="https://organiccej.github.io/Bollardkiller/assets/hook-hero-og.jpg" />
   <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" />
 
@@ -701,6 +701,22 @@
     .videos iframe { width: 100%; aspect-ratio: 9 / 16; border: 0; border-radius: 16px; background: #18181B; display: block; }
     @media (max-width: 680px) { .videos { grid-template-columns: 1fr 1fr; } .videos > :nth-child(3) { display: none; } }
   </style>
+  <style id="hook-css">
+    .hook { position: relative; display: block; overflow: hidden; background: #18181B; border-radius: 18px; aspect-ratio: 1 / 1; }
+    .hook img, .hook video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; }
+    .hook video { opacity: 0; } .hook.on video { opacity: 1; }
+    .showcase-card .hook { position: absolute; inset: 0; border-radius: inherit; aspect-ratio: auto; }
+    .showcase-card .hook img, .showcase-card .hook video { object-position: 50% 0; }
+    .post .hook-fig { max-width: 440px; margin: 20px auto 24px; }
+    .board-list { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 260px), 1fr)); gap: 28px 22px; border-top: 0; }
+    .board-list .board-item { border: 0; padding: 0; min-width: 0; }
+    .board-list .board-link { display: block; padding: 0; background: none; }
+    .board-list .board-link:hover { background: none; } .board-list .board-link:hover .board-title { text-decoration: underline; text-underline-offset: 4px; }
+    .board-list .board-link > div { display: block; margin-top: 14px; }
+    .board-list .board-title { display: block; margin-top: 8px; white-space: normal; line-height: 1.45; }
+    .board-list .board-date { display: block; margin-top: 6px; }
+    @media (max-width: 680px) { .board-list { grid-template-columns: 1fr 1fr; gap: 24px 14px; } .board-list .board-title { font-size: 0.95rem; } .hook { border-radius: 14px; } }
+  </style>
 </head>
 <body>
   <header class="header">
@@ -722,8 +738,9 @@
       <p class="hero-desc">마이홈 리페어 랩은 차가 자주 부딪히는 곳부터 찾아 알맞은 시설을 추천합니다. 볼라드, 카스토퍼, 코너보호대를 한 번에 설치할 수 있습니다.</p>
       <div class="hero-actions"><a class="btn-primary" href="#quote">사진으로 견적 문의</a><a class="btn-secondary" href="#check">장소별 추천 보기</a></div>
     </div>
-    <a class="showcase-card" href="post-crosswalk-bollard-standard.html"><img class="showcase-img" style="animation: none; opacity: 1;" src="assets/guri-jangja-crosswalk-bollard.jpg" fetchpriority="high" alt="구리시 장자대로 횡단보도 앞에 세운 노란 띠 볼라드" />
-      <div class="showcase-caption"><span>횡단보도 앞 볼라드</span><span>자세히 →</span></div></a>
+    <a class="showcase-card" href="post-removable-bollard-school.html">
+      <span class="hook"><img src="assets/hook-hero.jpg" alt="주차장 볼라드 설치 볼라드가 뽑힌다?" fetchpriority="high" /><video data-src="assets/hook-hero.mp4" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1"></video></span>
+      <div class="showcase-caption"><span>탈부착식 볼라드</span><span>설치 과정 →</span></div></a>
   </div></section>
   <section class="section" id="check" style="padding-top: 12px;"><div class="container"><div class="board-card">
     <div class="sec-head" style="margin-bottom: 20px;"><h2 class="sec-title">장소별로 필요한 시설</h2><p class="sec-sub">전부 설치하기보다 위험한 곳부터 막는 편이 낫습니다.</p></div>
@@ -755,11 +772,11 @@
   </div></section>
   <section class="section" id="posts" style="padding-bottom: 16px;"><div class="container"><div class="board-card"><h2 class="sec-title" style="margin-bottom: 18px;">알아두면 좋은 글</h2><ul class="board-list">
       <!-- 새 글 추가: 아래 <li>부터 </li>까지 한 줄을 복사해 이 줄 바로 밑에 붙이고 내용을 바꾸세요 -->
-      <li class="board-item"><a class="board-link" href="post-truck-blind-spot-bollard.html"><div><span class="board-tag">사고 예방</span><span class="board-title">트럭이 자꾸 박는 볼라드, 후진할 때 보이게 하는 방법</span></div><time class="board-date" datetime="2026-12-23">2026.12.23</time></a></li>
-      <li class="board-item"><a class="board-link" href="post-removable-bollard-school.html"><div><span class="board-tag">현장 영상</span><span class="board-title">탈부착식 볼라드, 학교 앞 차는 막고 필요할 때만 여는 방법</span></div><time class="board-date" datetime="2026-12-23">2026.12.23</time></a></li>
-      <li class="board-item"><a class="board-link" href="post-crosswalk-bollard-standard.html"><div><span class="board-tag">설치 기준</span><span class="board-title">횡단보도 앞 볼라드 설치 기준, 높이와 간격은 얼마일까</span></div><time class="board-date" datetime="2026-12-23">2026.12.23</time></a></li>
-      <li class="board-item"><a class="board-link" href="post-bollard-contractor-selection-guide.html"><div><span class="board-tag">업체 선택</span><span class="board-title">볼라드 설치 업체 고를 때 물어볼 5가지</span></div><time class="board-date" datetime="2026-12-20">2026.12.20</time></a></li>
-      <li class="board-item"><a class="board-link" href="post-seongdong-bollard-partial-replace.html"><div><span class="board-tag">성동구 현장</span><span class="board-title">택배차가 들이받은 볼라드, 성동구 교체와 보험 처리</span></div><time class="board-date" datetime="2026-12-20">2026.12.20</time></a></li>
+      <li class="board-item"><a class="board-link" href="post-truck-blind-spot-bollard.html"><span class="hook"><img src="assets/hook-post-truck-blind-spot-bollard.jpg" alt="트럭 볼라드 사고 왜 자꾸 박을까?" loading="lazy" /><video data-src="assets/hook-post-truck-blind-spot-bollard.mp4" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1"></video></span><div><span class="board-tag">사고 예방</span><span class="board-title">트럭이 자꾸 박는 볼라드, 후진할 때 보이게 하는 방법</span></div><time class="board-date" datetime="2026-12-23">2026.12.23</time></a></li>
+      <li class="board-item"><a class="board-link" href="post-removable-bollard-school.html"><span class="hook"><img src="assets/hook-post-removable-bollard-school.jpg" alt="탈부착식 볼라드 볼라드가 뽑힌다?" loading="lazy" /><video data-src="assets/hook-post-removable-bollard-school.mp4" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1"></video></span><div><span class="board-tag">현장 영상</span><span class="board-title">탈부착식 볼라드, 학교 앞 차는 막고 필요할 때만 여는 방법</span></div><time class="board-date" datetime="2026-12-23">2026.12.23</time></a></li>
+      <li class="board-item"><a class="board-link" href="post-crosswalk-bollard-standard.html"><span class="hook"><img src="assets/hook-post-crosswalk-bollard-standard.jpg" alt="횡단보도 볼라드 기준 높이는 몇 cm?" loading="lazy" /><video data-src="assets/hook-post-crosswalk-bollard-standard.mp4" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1"></video></span><div><span class="board-tag">설치 기준</span><span class="board-title">횡단보도 앞 볼라드 설치 기준, 높이와 간격은 얼마일까</span></div><time class="board-date" datetime="2026-12-23">2026.12.23</time></a></li>
+      <li class="board-item"><a class="board-link" href="post-bollard-contractor-selection-guide.html"><span class="hook"><img src="assets/hook-post-bollard-contractor-selection-guide.jpg" alt="볼라드 설치 업체 아무 데나 맡기면?" loading="lazy" /><video data-src="assets/hook-post-bollard-contractor-selection-guide.mp4" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1"></video></span><div><span class="board-tag">업체 선택</span><span class="board-title">볼라드 설치 업체 고를 때 물어볼 5가지</span></div><time class="board-date" datetime="2026-12-20">2026.12.20</time></a></li>
+      <li class="board-item"><a class="board-link" href="post-seongdong-bollard-partial-replace.html"><span class="hook"><img src="assets/hook-post-seongdong-bollard-partial-replace.jpg" alt="택배차가 박은 볼라드 수리비는 누가 낼까?" loading="lazy" /><video data-src="assets/hook-post-seongdong-bollard-partial-replace.mp4" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1"></video></span><div><span class="board-tag">성동구 현장</span><span class="board-title">택배차가 들이받은 볼라드, 성동구 교체와 보험 처리</span></div><time class="board-date" datetime="2026-12-20">2026.12.20</time></a></li>
   </ul></div></div></section>
   <section class="section faq" id="faq" style="padding-top: 16px; padding-bottom: 16px;"><div class="container"><div class="board-card">
     <h2 class="sec-title" style="margin-bottom: 18px;">자주 묻는 질문</h2>
@@ -823,5 +840,20 @@
     });
   })();
 </script>
+  <script id="hook-js">
+  (function () {
+    var v = document.querySelectorAll('.hook video');
+    if (!('IntersectionObserver' in window) || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    var o = new IntersectionObserver(function (es) {
+      es.forEach(function (e) {
+        var m = e.target.querySelector('video');
+        if (!e.isIntersecting) { m.pause(); return; }
+        if (!m.src) { m.src = m.getAttribute('data-src'); m.addEventListener('playing', function () { m.parentNode.classList.add('on'); }); }
+        var p = m.play(); if (p && p.catch) p.catch(function () {});
+      });
+    }, { threshold: 0.25 });
+    v.forEach(function (m) { m.muted = true; o.observe(m.parentNode); });
+  })();
+  </script>
 </body>
 </html>
